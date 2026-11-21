@@ -1,13 +1,13 @@
 ---
 title: MathJax LaTeX 综合测试页面
-description: 一个用于全面测试 VitePress 中 MathJax v4 渲染效果的页面，涵盖各种公式和边缘情况。目前仅适用于nolebase-template，不适用于原版。
+description: 一个用于全面测试 Nuxt Content 中 MathJax v4 渲染效果的页面，涵盖各种公式和边缘情况。目前仅适用于nolebase-template，不适用于原版。
 ---
 
 # MathJax LaTeX 综合测试页面
 
 欢迎来到 MathJax 渲染测试页面！
 
-此页面的目的是全面检验您在 VitePress 项目中集成的 MathJax v4 是否工作正常。它包含了从基础的行内公式到复杂的多行矩阵，再到与 Markdown 语法可能冲突的边缘情况。
+此页面的目的是全面检验您在 Nuxt Content 项目中集成的 MathJax v4 是否工作正常。它包含了从基础的行内公式到复杂的多行矩阵，再到与 Markdown 语法可能冲突的边缘情况。
 
 如果此页面上的所有公式都能正确、清晰地显示，那么恭喜你，你的配置非常完美！
 
